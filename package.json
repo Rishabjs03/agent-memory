@@ -1,5 +1,5 @@
 {
-  "name": "@anthropic-agents/agent-memory",
+  "name": "@rishabjs03/agent-memory",
   "version": "1.0.0",
   "description": "Persistent, file-based memory system for AI agents. Store, recall, and consolidate memories across conversations with LLM-powered relevance search.",
   "type": "module",

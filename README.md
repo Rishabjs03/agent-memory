@@ -1,4 +1,4 @@
-# @anthropic-agents/agent-memory
+# @rishabjs03/agent-memory
 
 > Persistent, file-based memory system for AI agents.
 
@@ -16,19 +16,19 @@ Extracted from a production AI coding agent. Store, recall, and consolidate memo
 ## Install
 
 ```bash
-npm install @anthropic-agents/agent-memory
+npm install @rishabjs03/agent-memory
 ```
 
 ## Quick Start
 
 ```typescript
-import { MemorySystem } from '@anthropic-agents/agent-memory';
+import { MemorySystem } from '@rishabjs03/agent-memory';
 
 const memory = new MemorySystem({
   memoryDir: './.agent/memory',
   // Optional: provide LLM function for smart recall
   llmQuery: async (prompt, system) => {
-    const response = await anthropic.messages.create({
+    const response = await llm.messages.create({
       model: 'claude-3-5-haiku-20241022',
       system,
       messages: [{ role: 'user', content: prompt }],
@@ -69,7 +69,7 @@ const systemPrompt = await memory.buildSystemPrompt();
 Run nightly to distill daily logs into structured memories:
 
 ```typescript
-import { MemoryConsolidator } from '@anthropic-agents/agent-memory';
+import { MemoryConsolidator } from '@rishabjs03/agent-memory';
 
 const consolidator = new MemoryConsolidator({
   logsDir: './.agent/memory/logs',

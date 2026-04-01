@@ -1,5 +1,5 @@
 /**
- * @anthropic-agents/agent-memory
+ * @rishabjs03/agent-memory
  *
  * Persistent, file-based memory system for AI agents.
  * Store, recall, and consolidate memories across conversations.
