@@ -1,0 +1,13 @@
+{
+  "name": "@anthropic-agents/agent-memory",
+  "version": "1.0.0",
+  "description": "Persistent, file-based memory system for AI agents. Store, recall, and consolidate memories across conversations with LLM-powered relevance search.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": { ".": { "import": "./dist/index.js", "types": "./dist/index.d.ts" } },
+  "scripts": { "build": "tsc", "dev": "tsc --watch" },
+  "keywords": ["ai", "agent", "memory", "persistence", "llm", "recall", "long-term-memory"],
+  "license": "MIT",
+  "devDependencies": { "typescript": "^5.4.0" }
+}
